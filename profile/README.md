@@ -1,10 +1,14 @@
-# NiteForge — Playnite Reforged Ecosystem
+<div align="center">
+  <img src="../assets/social-banner.png" alt="NiteForge — Playnite Reforged Ecosystem" width="100%" />
 
-Modernized, actively maintained **Reforged** extensions for [Playnite](https://playnite.link/) — engineered with .NET 4.6.2 SDK-style builds, Playnite SDK 6.18.0, security hardening, and clean UI integration.
+  # NiteForge — Playnite Reforged Ecosystem
 
-🌐 **Showcase & Downloads:** [https://niteforge.dev](https://niteforge.dev)  
-💬 **Community Discord:** [https://dsc.gg/goover](https://dsc.gg/goover)  
-💖 **Support Development:** [https://donate.goover.dev](https://donate.goover.dev)
+  Modernized, actively maintained **Reforged** extensions for [Playnite](https://playnite.link/) — engineered with .NET 4.6.2 SDK-style builds, Playnite SDK 6.18.0, security hardening, and clean UI integration.
+
+  [![Website](https://img.shields.io/badge/niteforge.dev-Showcase%20%26%20Downloads-ea8024?style=flat-square&logo=googlechrome&logoColor=white)](https://niteforge.dev)
+  [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://dsc.gg/goover)
+  [![Support](https://img.shields.io/badge/Support-donate.goover.dev-ff69b4?style=flat-square&logo=ko-fi&logoColor=white)](https://donate.goover.dev)
+</div>
 
 ---
 
