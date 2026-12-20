@@ -1,0 +1,85 @@
+name: Bug Report
+description: Report a bug, crash, or unexpected behavior in a NiteForge Playnite plugin.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please fill out the fields below so I can reproduce and fix it quickly.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: Clearly describe what happened and what you expected to happen instead.
+      placeholder: When I open the plugin settings...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Step-by-step instructions to reproduce the issue.
+      placeholder: |
+        1. Open Playnite Desktop / Fullscreen
+        2. Go to ...
+        3. Click ...
+        4. Observe error
+    validations:
+      required: true
+
+  - type: input
+    id: plugin_version
+    attributes:
+      label: Plugin Version
+      description: Installed version of this plugin (check Playnite Add-ons -> Installed).
+      placeholder: e.g. 1.1.0
+    validations:
+      required: true
+
+  - type: input
+    id: playnite_version
+    attributes:
+      label: Playnite Version & Mode
+      description: Your Playnite version and whether this happens in Desktop or Fullscreen mode.
+      placeholder: e.g. Playnite 10.35 (Desktop)
+    validations:
+      required: true
+
+  - type: input
+    id: theme
+    attributes:
+      label: Active Playnite Theme
+      description: Name of the Desktop or Fullscreen theme you are using.
+      placeholder: e.g. Penumbra Night 1.4.0 / Default
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs / Error Details
+      description: Paste any relevant lines from `%APPDATA%\Playnite\extensions.log` or `playnite.log` (remove personal tokens/paths if needed).
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or Additional Context
+      description: Drag and drop screenshots or add any extra context that may help.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Pre-Submission Checklist
+      options:
+        - label: I am using the latest release from NiteForge / niteforge.dev.
+          required: true
+        - label: I searched existing issues to make sure this is not a duplicate.
+          required: true

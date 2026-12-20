@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation & Setup Guides (niteforge.dev)
+    url: https://niteforge.dev/docs.html
+    about: Read setup manuals, troubleshooting guides, and plugin documentation.
+  - name: Discord Community Support
+    url: https://dsc.gg/goover
+    about: Ask questions, get quick troubleshooting help, or discuss Playnite setups.
