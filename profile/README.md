@@ -16,6 +16,7 @@
 
 | Plugin | Type | Repository |
 | :--- | :--- | :--- |
+| **NiteForge Manager** | Store & Auto-Updater | [NiteForge/NiteForge-Manager](https://github.com/NiteForge/NiteForge-Manager) |
 | **GameActivity Reforged** | Generic Plugin | [NiteForge/GameActivity](https://github.com/NiteForge/GameActivity) |
 | **PlayerActivities Reforged** | Generic Plugin | [NiteForge/PlayerActivities](https://github.com/NiteForge/PlayerActivities) |
 | **DuplicateHider Reforged** | Generic Plugin | [NiteForge/DuplicateHider](https://github.com/NiteForge/DuplicateHider) |
